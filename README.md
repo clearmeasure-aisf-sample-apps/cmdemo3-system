@@ -75,3 +75,7 @@ Run `pwsh -NoProfile -File scripts/write-gitops.ps1` and commit what it writes; 
 `set-argocd-viewer-password.ps1` of the kit makes one, sets it as the administrator through Argo CD's API, proves
 that `viewer` reads and cannot sync, and puts it into the keyring of the person's login (never on the screen). The administrator's first password is in the cluster, in Secret
 `argocd-initial-admin-secret` of namespace `argocd`.
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
