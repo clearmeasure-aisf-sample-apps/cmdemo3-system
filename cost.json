@@ -1,0 +1,53 @@
+{
+  "generated": "2027-01-02T08:41:17Z",
+  "currency": "USD",
+  "asOf": "2027-01-01",
+  "system": {
+    "yesterday": 1.1,
+    "last7Days": 7.72,
+    "monthToDate": 1.1
+  },
+  "environments": [
+    {
+      "name": "tdd",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "uat",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "prod",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "shared",
+      "yesterday": 1.1,
+      "last7Days": 7.72,
+      "monthToDate": 1.1,
+      "topServices": [
+        {
+          "name": "Load Balancer",
+          "monthToDate": 0.6
+        },
+        {
+          "name": "Virtual Network",
+          "monthToDate": 0.24
+        },
+        {
+          "name": "Container Registry",
+          "monthToDate": 0.17
+        }
+      ]
+    }
+  ]
+}
